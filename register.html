@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/scripts.js" defer></script>
+    <style>
+        body{
+            background-image: url(assets/comp.jpg);
+
+font-size: 200%;
+        }
+    .container{
+        padding:30px 30px;
+        margin-top:0%;
+    }
+
+   header nav {
+        display:flex;
+        align-items: center;
+        justify-content:space-between;
+        flex-wrap: wrap;
+        position:fixed;
+        display: flex;
+        justify-content: space-between;
+        top:0;
+        left:0;
+        width:100%;
+        height:11%;
+        background-color: grey;
+
+    }
+    header nav ul li{
+        display:inline-block;
+        list-style:none;
+        margin:10px 20px;
+
+    }
+    header nav ul li a{
+        content:normal ;
+        color:white;
+        text-decoration: none;
+        font-size:18px;
+        position:relative;
+        background-color: grey;
+     }
+     header nav ul li a:after{
+        content:'';
+        width:0;
+        height:3px;
+        background:red;
+        position:absolute;
+        left:0;
+        bottom:-6px;
+        transition:0.5s;
+     }
+     header nav ul li a:hover::after{
+        width:100%;
+     }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="MyWebsite.html">Home</a></li>
+                <li><a href="about me.html">About Me</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="login.html">Courses</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="contact.html">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Register</h1>
+        <form action="php/register.php" method="post" enctype="multipart/form-data" id="registerForm">
+            <label for="first_name" style="color: #a70a0a">First Name:</label>
+            <input type="text" id="first_name" name="first_name" style="width:50%" required>
+
+            <label for="middle_name" style="color: #a70a0a">Middle Name:</label>
+            <input type="text" id="middle_name" name="middle_name" style="width:50%">
+
+            <label for="surname" style="color: #a70a0a">Surname:</label>
+            <input type="text" id="surname" name="surname" style="width:50%" required>
+
+            <label for="username" style="color: #a70a0a">Username:</label>
+            <input type="text" id="username" name="username" style="width:50%" required>
+
+            <label for="password" style="color: #a70a0a">Password:</label>
+            <input type="password" id="password" name="password" style="width:50%" required>
+
+            <label for="cv" style="color: #a70a0a">Upload CV:</label>
+            <input type="file" id="cv" name="cv"  style="width:50%" required>
+
+            <label for="email" style="color: #a70a0a">Email:</label>
+            <input type="email" id="email" name="email" style="width:50%" required>
+
+            <label for="mobile_number" style="color: #a70a0a">Mobile Number:</label>
+            <input type="text" id="mobile_number" name="mobile_number" style="width:50%" required>
+
+            <label for="facebook" style="color: #a70a0a">Facebook:</label>
+            <input type="text" id="facebook" name="facebook" style="width:50%">
+
+            <label for="twitter" style="color: #a70a0a">Twitter:</label>
+            <input type="text" id="twitter" name="twitter" style="width:50%">
+
+            <label for="instagram" style="color: #a70a0a">Instagram:</label>
+            <input type="text" id="instagram" name="instagram" style="width:50%"><br>
+
+
+            <input type="submit" value="Register" style="font-size:70%;">
+        </form>
+    </main>
+</body>
+</html>

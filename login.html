@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <!-- Include Bootstrap CSS -->
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        body{
+            background-image: url(assets/security.jpg);
+        }
+    .container{
+        padding:30px 30px;
+        margin-top:0%;
+    }
+
+   nav {
+        display:flex;
+        align-items: center;
+        justify-content:space-between;
+        flex-wrap: wrap;
+        background-color: rgba(175, 190, 190, 0.164);
+    }
+    nav ul li{
+        display:inline-block;
+        list-style:none;
+        margin:10px 20px;
+
+    }
+     nav ul li a{
+        content:normal ;
+        color:white;
+        text-decoration: none;
+        font-size:18px;
+        position:relative;
+     }
+     nav ul li a:after{
+        content:'';
+        width:0;
+        height:3px;
+        background:red;
+        position:absolute;
+        left:0;
+        bottom:-6px;
+        transition:0.5s;
+     }
+     nav ul li a:hover::after{
+        width:100%;
+     }
+</style>
+</head>
+<body>
+     <div>  <nav>
+        <ul>
+            <li><a href="MyWebsite.html">Home</a></li>
+            <li><a href="about me.html">About me</a></li>
+            <li><a href="CV.html">CV</a></li>
+            <li><a href="#">courses</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            
+        </ul>
+</nav>
+    <main class="d-flex justify-content-center align-items-center vh-100">
+        <div class="card p-4">
+            <h1 class="text-center" style="color:greenyellow">Login</h1>
+            <form action="php/login.php" method="post">
+                <div class="form-group">
+                    <label for="username" style="color:greenyellow">Username:</label>
+                    <input type="text" id="username" name="username" class="form-control" style="width:50%" required>
+                </div>
+                <div class="form-group">
+                    <label for="password" style="color:greenyellow">Password:</label>
+                    <input type="password" id="password" name="password" class="form-control" style="width:50%" required>
+                </div>
+                <div class="form-group text-center">
+                    <input type="submit" value="Login" class="btn btn-primary"><br>
+                    <label for="Do not Have Account?" style="color:greenyellow">Do not Have Account?</label><br>
+                    <a href="register.html" class="btn btn-primary">Register</a>
+                </div>
+            </form>
+        </div>
+    </main>
+    <footer class="bg-dark text-white mt-5 p-4 text-center" style="color:greenyellow">
+        &copy; 2024 Frank vedastus..
+    </footer>
+    <!-- Include Bootstrap JS and dependencies -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

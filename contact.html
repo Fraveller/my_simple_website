@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>contact</title>
+  <style>
+    body{
+        background-image: url(assets/communication.jpg);
+    }
+    .container{
+                padding:30px 30px;
+                margin-top:0%;
+                
+            }
+
+            nav {
+                display:flex;
+                align-items: center;
+                justify-content:space-between;
+                flex-wrap: wrap;
+                background-color:  rgba(175, 190, 190, 0.164);
+                position:fixed;
+        display: flex;
+        justify-content: space-between;
+        top:0;
+        left:0;
+        width:100%;
+        height:11%;
+
+            }
+            nav ul li{
+                display:inline-block;
+                list-style:none;
+                margin:10px 20px;
+
+            }
+             nav ul li a{
+                content:normal ;
+                color:white;
+                text-decoration: none;
+                font-size:18px;
+                position:relative;
+             }
+             nav ul li a:after{
+                content:'';
+                width:0;
+                height:3px;
+                background:red;
+                position:absolute;
+                left:0;
+                bottom:-6px;
+                transition:0.5s;
+             }
+             nav ul li a:hover::after{
+                width:100%;
+             }
+    .contact-left{
+    flex-basis:35% ;
+    margin-top:30%;
+    float:left;
+    padding-left: 0%;
+}
+.sub-title{
+font-size:60px;
+font-weight:600;
+color:white;
+}
+.contact-left p{
+    margin-top:30px;
+    color:yellowgreen;
+}
+.copyright{
+    width:100%;
+    text-align:center;
+    padding:25px;
+    background:#262626;
+    font-weight: 300;
+    margin-top: 650px;
+}
+  </style>
+</head>
+<body>
+   <nav>
+    <ul>
+        <li><a href="MyWebsite.html">Home</a></li>
+        <li><a href="about me.html">About me</a></li>
+        <li><a href="CV.html">CV</a></li>
+        <li><a href="login.html">courses</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        
+    </ul>
+</nav>
+
+  <div id="contact">
+    <div class="container" style="background-image: url(communication.jpg);" >
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title" style="color:yellowgreen">contact me</h1>
+                <p style="color:yellowgreen" >msafirifrank485@gmail.com</p>
+                <p><img src="assets/call.png" height="30" width="30"><br>0623894302</p>
+                <div class="social icons">
+                    <a href="http://facebook.com/" class="facebook"><img src="assets/nfacebook.jpg" height="30" width="30"></a>
+                    <a href="http://instagram.com/" class="instagram"><img src="assets/insta.jpg" height="30" width="30"></a>
+                    <a href="http://twiter.com/" class="twiter"><img src="assets/twt.jpg" height="30" width="30"></a>
+                    <a href="http://whatsapp.com/" class="whatsapp"><img src="assets/what.jpg" height="30" width="30"></a>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="copyright">
+  <p> Copyright @ Frank</p>
+</div>
+  
+</body>
+</html>

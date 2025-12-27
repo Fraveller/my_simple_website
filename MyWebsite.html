@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Page</title>
+        <style>
+            *{
+                margin:0px;
+                padding:0px;
+                font-family:'poppons',sans-serif;
+                box-sizing:border-box;
+            }
+            html{
+                scroll-behavior: smooth;
+            }
+            body{
+                background:black;
+                color:whitesmoke;
+            }
+            #header{
+                width:100%;
+                height:100vh;
+                background-image:url(assets/frank.jpg);
+                background-size:cover;
+                background-position: center;
+
+            }
+            .container{
+                padding:30px 30px;
+                margin-top:0%;
+            }
+
+            nav {
+                display:flex;
+                align-items:center;
+                justify-content:space-between;
+                flex-wrap: wrap;
+                position:fixed;
+                top:0;
+                left:0;
+                width:100%;
+                height:10%;
+                background-color: rgba(175, 190, 190, 0.164);
+
+            }
+            nav ul li{
+                display:inline-block;
+                list-style:none;
+                margin:10px 20px;
+
+            }
+             nav ul li a{
+                content:normal ;
+                color:#fff;
+                text-decoration: none;
+                font-size:18px;
+                position:relative;
+             }
+             nav ul li a:after{
+                content:'';
+                width:0;
+                height:3px;
+                background:red;
+                position:absolute;
+                left:0;
+                bottom:-7px;
+                transition:0.5s;
+             }
+             nav ul li a:hover::after{
+                width:100%;
+             }
+             .header-text{
+                margin-top:10%;
+                font-size:30px
+             }
+             .header-text h1{
+                font-size:60px;
+                margin-top:50px;
+             }
+             .header-text h1 span{
+                color:red
+             }
+</style>
+    </head>
+    <body>
+        <div id="header">
+            <div class="container">
+                <nav>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="about me.html">About me</a></li>
+                            <li><a href="CV.html">CV</a></li>
+                            <li><a href="courses.html">courses</a></li>
+                            <li><a href="register.html">Register</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            
+                        </ul>
+                </nav>
+                <div class="header-text">
+                    <p>A student</p>
+                    <h1>hello,U'm <span>Frank</span> your <br>most welcome in My<br> Comprehensive website <br>that you may find personal<br> details and professional skills</h1>
+                </div>
+            </div>
+        </div>            
+        
+    </body>
+</html>
